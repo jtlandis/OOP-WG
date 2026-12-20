@@ -113,10 +113,12 @@ desirability:
   macOS, the timer used by
   [`bench::mark()`](https://bench.r-lib.org/reference/mark.html) has ~40
   ns granularity.
-- Use `lobstr::obj_sizes()` to measure marginal memory usage when
-  objects share references. Pass two equivalent objects to
-  `obj_sizes()`: the first result includes the shared graph, while the
-  second includes only the new object’s contribution.
+- Use
+  [`lobstr::obj_sizes()`](https://lobstr.r-lib.org/reference/obj_size.html)
+  to measure marginal memory usage when objects share references. Pass
+  two equivalent objects to `obj_sizes()`: the first result includes the
+  shared graph, while the second includes only the new object’s
+  contribution.
 
 ### Coding
 
